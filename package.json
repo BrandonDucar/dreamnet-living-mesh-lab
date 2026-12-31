@@ -1,0 +1,29 @@
+{
+  "name": "dreamnet-living-mesh-lab",
+  "version": "0.1.0",
+  "description": "Zero-dependency deterministic simulation comparing Physarum-inspired adaptive mesh routing against a centralized Dijkstra baseline under link cuts and coordinator loss.",
+  "type": "module",
+  "license": "Apache-2.0",
+  "author": "Brandon Ducar (Sole Proprietor)",
+  "engines": {
+    "node": ">=20"
+  },
+  "exports": {
+    "./physarum": "./src/physarum_mesh.mjs",
+    "./centralized": "./src/centralized_router.mjs",
+    "./benchmark": "./src/benchmark.mjs"
+  },
+  "scripts": {
+    "test": "node --test",
+    "bench": "node src/benchmark.mjs"
+  },
+  "keywords": [
+    "physarum",
+    "adaptive-routing",
+    "mesh-network",
+    "multi-agent-systems",
+    "fault-tolerance",
+    "deterministic-benchmark",
+    "zero-dependency"
+  ]
+}

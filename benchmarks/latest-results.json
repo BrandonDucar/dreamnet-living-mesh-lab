@@ -1,0 +1,226 @@
+{
+  "schemaVersion": "1.0.0",
+  "benchmarkVersion": "0.1.0",
+  "commercialTag": {
+    "entity": "Brandon Ducar (Sole Proprietor)",
+    "pricing": null,
+    "authority_granted": false,
+    "self_certification_forbidden": true
+  },
+  "disclosure": "Simulation/benchmark only — not a physical hardware deployment or production network.",
+  "config": {
+    "seed": 20261231,
+    "totalSteps": 20,
+    "packetsPerStep": 24,
+    "faultInjectStep": 6,
+    "faultRestoreStep": 15,
+    "recoveryThreshold": 0.9,
+    "recoveryConsecutiveSteps": 2
+  },
+  "matrix": [
+    {
+      "topology": "torus_grid",
+      "nodeCount": 16,
+      "edgeCount": 32,
+      "scenario": "adversarial_link_cuts",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 3.392,
+        "meanLatencyMs": 8.49,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 471,
+        "deliveryRate": 0.9813,
+        "faultWindowDeliveryRate": 0.9531,
+        "meanHops": 2.219,
+        "meanLatencyMs": 8.024,
+        "recoverySteps": 2,
+        "dropReasons": {
+          "stale_route": 9
+        }
+      },
+      "deltaDeliveryRate": 0.0187,
+      "deltaFaultWindowDeliveryRate": 0.0469
+    },
+    {
+      "topology": "torus_grid",
+      "nodeCount": 16,
+      "edgeCount": 32,
+      "scenario": "coordinator_loss_spof",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 3.477,
+        "meanLatencyMs": 8.548,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 360,
+        "deliveryRate": 0.75,
+        "faultWindowDeliveryRate": 0.375,
+        "meanHops": 2.172,
+        "meanLatencyMs": 8.039,
+        "recoverySteps": 5,
+        "dropReasons": {
+          "coordinator_spof_outage": 120
+        }
+      },
+      "deltaDeliveryRate": 0.25,
+      "deltaFaultWindowDeliveryRate": 0.625
+    },
+    {
+      "topology": "scale_free_mesh",
+      "nodeCount": 16,
+      "edgeCount": 45,
+      "scenario": "adversarial_link_cuts",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 1.994,
+        "meanLatencyMs": 7.529,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 479,
+        "deliveryRate": 0.9979,
+        "faultWindowDeliveryRate": 0.9948,
+        "meanHops": 1.695,
+        "meanLatencyMs": 9.275,
+        "recoverySteps": 0,
+        "dropReasons": {
+          "stale_route": 1
+        }
+      },
+      "deltaDeliveryRate": 0.0021,
+      "deltaFaultWindowDeliveryRate": 0.0052
+    },
+    {
+      "topology": "scale_free_mesh",
+      "nodeCount": 16,
+      "edgeCount": 45,
+      "scenario": "coordinator_loss_spof",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 2.421,
+        "meanLatencyMs": 9.548,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 360,
+        "deliveryRate": 0.75,
+        "faultWindowDeliveryRate": 0.375,
+        "meanHops": 1.836,
+        "meanLatencyMs": 9.892,
+        "recoverySteps": 5,
+        "dropReasons": {
+          "coordinator_spof_outage": 120
+        }
+      },
+      "deltaDeliveryRate": 0.25,
+      "deltaFaultWindowDeliveryRate": 0.625
+    },
+    {
+      "topology": "hierarchical_cluster",
+      "nodeCount": 18,
+      "edgeCount": 39,
+      "scenario": "adversarial_link_cuts",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 5.825,
+        "meanLatencyMs": 16.681,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 458,
+        "deliveryRate": 0.9542,
+        "faultWindowDeliveryRate": 0.8854,
+        "meanHops": 2.38,
+        "meanLatencyMs": 10,
+        "recoverySteps": 2,
+        "dropReasons": {
+          "stale_route": 22
+        }
+      },
+      "deltaDeliveryRate": 0.0458,
+      "deltaFaultWindowDeliveryRate": 0.1146
+    },
+    {
+      "topology": "hierarchical_cluster",
+      "nodeCount": 18,
+      "edgeCount": 39,
+      "scenario": "coordinator_loss_spof",
+      "physarum": {
+        "attempted": 480,
+        "delivered": 480,
+        "deliveryRate": 1,
+        "faultWindowDeliveryRate": 1,
+        "meanHops": 4.94,
+        "meanLatencyMs": 14.346,
+        "recoverySteps": 0,
+        "dropReasons": {}
+      },
+      "centralized": {
+        "attempted": 480,
+        "delivered": 360,
+        "deliveryRate": 0.75,
+        "faultWindowDeliveryRate": 0.375,
+        "meanHops": 2.403,
+        "meanLatencyMs": 10.128,
+        "recoverySteps": 5,
+        "dropReasons": {
+          "coordinator_spof_outage": 120
+        }
+      },
+      "deltaDeliveryRate": 0.25,
+      "deltaFaultWindowDeliveryRate": 0.625
+    }
+  ],
+  "summary": {
+    "physarum": {
+      "scenariosCompleted": 6,
+      "scenariosRecovered": 6,
+      "meanDeliveryRate": 1,
+      "meanFaultWindowDeliveryRate": 1,
+      "meanHops": 3.675,
+      "meanLatencyMs": 10.857,
+      "meanRecoverySteps": 0
+    },
+    "centralized": {
+      "scenariosCompleted": 6,
+      "scenariosRecovered": 6,
+      "meanDeliveryRate": 0.8639,
+      "meanFaultWindowDeliveryRate": 0.6597,
+      "meanHops": 2.118,
+      "meanLatencyMs": 9.226,
+      "meanRecoverySteps": 3.167
+    },
+    "deltaMeanDeliveryRate": 0.1361,
+    "deltaMeanFaultWindowDeliveryRate": 0.3403
+  },
+  "receiptScope": "canonical_json(schemaVersion,benchmarkVersion,commercialTag,disclosure,config,matrix,summary)",
+  "receiptSha256": "3deb7536e5d652b31e3908ce10253b33f50c02314aaf60588a6af28b8a8a70de"
+}
